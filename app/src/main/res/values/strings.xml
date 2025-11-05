@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Animaux et Chiffres</string>
+    <string name="animaux_title">Animaux</string>
+    <string name="chiffres_title">Apprendre les Chiffres</string>
+    <string name="animaux_list_title">Découvre les Animaux</string>
+    <string name="voir_chiffres">Voir les chiffres</string>
+    <string name="retour">Retour</string>
+    <string name="ecouter_cri">Écouter le cri</string>
+    <string name="click_animal">Clique sur un animal pour en savoir plus</string>
+    <string name="click_sound">🔊 Appuie sur le bouton pour entendre l\'animal</string>
+
+    <!-- Noms des animaux -->
+    <string name="chat">Chat</string>
+    <string name="chien">Chien</string>
+    <string name="vache">Vache</string>
+    <string name="cheval">Cheval</string>
+    <string name="mouton">Mouton</string>
+    <string name="lion">Lion</string>
+
+    <!-- Toast messages -->
+    <string name="toast_chat">Coucou chat 🐱</string>
+    <string name="toast_chien">Coucou chien 🐶</string>
+</resources>

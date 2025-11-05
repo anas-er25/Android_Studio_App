@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/app_icon"
+        android:label="Animaux et Chiffres"
+        android:roundIcon="@drawable/app_icon_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <!-- Activité principale -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activité Chiffre -->
+        <activity
+            android:name=".ChiffreActivity"
+            android:label="Apprendre les Chiffres"
+            android:parentActivityName=".MainActivity">
+        </activity>
+
+        <!-- Activité Liste des Animaux (Activité 12) -->
+        <activity
+            android:name="com.learn.multimidea.AnimauxListActivity"
+            android:label="Découvre les Animaux"
+            android:exported="true">
+        </activity>
+
+        <!-- Activité Détail Animal -->
+        <activity
+            android:name="com.learn.multimidea.DetailAnimalActivity"
+            android:label="Détail de l'Animal"
+            android:parentActivityName="com.learn.multimidea.AnimauxListActivity">
+        </activity>
+
+    </application>
+
+</manifest>
